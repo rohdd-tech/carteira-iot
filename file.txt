@@ -1,0 +1,8 @@
+dashboard-afericao/
+├── index.html                  (o dashboard, copiado do canvas)
+├── README.md
+├── .gitignore
+├── .nojekyll
+└── .github/
+    └── workflows/
+        └── pages.yml           (opcional, publicação automática)
